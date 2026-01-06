@@ -14,7 +14,7 @@
             
             /* 風格設定 */
             --border: 3px solid var(--ink-black);
-            --shadow: 6px 6px 0px var(--ink-black); /* 硬派黑影 */
+            --shadow: 6px 6px 0px var(--ink-black);
             --radius: 16px;
         }
 
@@ -30,21 +30,18 @@
 
         #app { width: 100%; max-width: 480px; padding-bottom: 60px; }
 
-        /* --- Header (滿版圖設計) --- */
+        /* --- Header --- */
         header {
             background: var(--horse-white);
             border: var(--border); border-radius: var(--radius);
             box-shadow: var(--shadow); margin-bottom: 25px;
             overflow: hidden; padding: 0; text-align: center;
         }
-        
         .hero-img {
             width: 100%; height: auto; display: block;
             border-bottom: 3px solid var(--ink-black); object-fit: cover;
         }
-
         .header-content { padding: 20px; }
-
         h1 { font-size: 1.5rem; margin: 0; font-weight: 900; letter-spacing: 1px; }
         .subtitle { 
             background: var(--ink-black); color: var(--horse-white); 
@@ -56,7 +53,7 @@
             color: var(--mane-orange); text-shadow: 1px 1px 0 #fff;
         }
 
-        /* --- Stats Card (KPI) --- */
+        /* --- Stats Card --- */
         .card {
             background: var(--horse-white); border: var(--border); border-radius: var(--radius);
             box-shadow: var(--shadow); padding: 20px; margin-bottom: 25px;
@@ -66,15 +63,10 @@
             border-bottom: 3px solid #eee; padding-bottom: 10px; 
             display:flex; justify-content:space-between; align-items:center;
         }
-
-        /* Dashboard Numbers */
         .dashboard-row { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 15px; }
-        .stat-group { text-align: left; }
-        .stat-group.right { text-align: right; }
         .stat-label { font-size: 0.85rem; font-weight: bold; color: #666; display: block; margin-bottom: 5px; }
         .stat-number { font-size: 1.8rem; font-weight: 900; line-height: 1; }
         .stat-number.orange { color: var(--mane-orange); }
-
         .progress-container {
             height: 20px; border: var(--border); border-radius: 10px;
             background: #fff; overflow: hidden; position: relative;
@@ -97,12 +89,11 @@
         .daily-date { font-weight: bold; font-family: monospace; font-size: 1rem; }
         .daily-input {
             width: 140px; padding: 8px; border: 2px solid #000; border-radius: 8px;
-            font-size: 1rem; outline: none; text-align: right; font-weight: bold;
-            background: #fff;
+            font-size: 1rem; outline: none; text-align: right; font-weight: bold; background: #fff;
         }
         .daily-input:focus { border-color: var(--mane-orange); background: #FFF3E0; }
 
-        /* --- 🔥 M&M Combos (Enhanced) --- */
+        /* --- 🔥 M&M Combos --- */
         .combo-card {
             border: 3px solid #000; border-radius: 12px; margin-bottom: 20px;
             overflow: hidden; background: #fff; position: relative;
@@ -112,23 +103,16 @@
             display: flex; justify-content: space-between; align-items: center;
         }
         .header-mary { background: #FF9800; }
-        .header-mark { background: #3F51B5; }
-
-        /* The + Button */
+        .header-marc { background: #3F51B5; } /* Updated Class Name to Marc */
         .toggle-btn {
             background: #fff; color: #000; width: 30px; height: 30px;
             border-radius: 50%; border: 2px solid #000;
             display: flex; align-items: center; justify-content: center;
             font-size: 1.5rem; font-weight: bold; cursor: pointer;
-            box-shadow: 2px 2px 0 rgba(0,0,0,0.3);
-            line-height: 0; padding-bottom: 4px; /* visually center the + */
+            box-shadow: 2px 2px 0 rgba(0,0,0,0.3); line-height: 0; padding-bottom: 4px;
         }
-        .toggle-btn:active { transform: translate(1px, 1px); box-shadow: none; }
-
         .combo-body { padding: 15px; }
-        .combo-price-row {
-            display: flex; align-items: baseline; gap: 8px; margin-bottom: 10px;
-        }
+        .combo-price-row { display: flex; align-items: baseline; gap: 8px; margin-bottom: 10px; }
         .final-price { font-size: 1.6rem; font-weight: 900; color: #d32f2f; }
         .orig-price { text-decoration: line-through; color: #999; font-size: 0.9rem; }
         .save-badge { 
@@ -136,37 +120,13 @@
             border-radius: 4px; font-weight: bold; transform: rotate(-5deg);
         }
         .combo-items { margin: 0; padding-left: 20px; font-size: 0.95rem; line-height: 1.6; color: #333; margin-bottom: 10px;}
-        .combo-target {
-            padding-top: 10px; border-top: 2px dashed #eee;
-            font-size: 0.85rem; font-weight: bold; color: #555;
-        }
-
-        /* --- Expanded Details --- */
-        .combo-details {
-            display: none; /* Hidden by default */
-            background: #F9F9F9; padding: 15px; border-top: 2px solid #000;
-        }
-        .detail-item {
-            margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px dotted #ccc;
-        }
+        .combo-target { padding-top: 10px; border-top: 2px dashed #eee; font-size: 0.85rem; font-weight: bold; color: #555; }
+        .combo-details { display: none; background: #F9F9F9; padding: 15px; border-top: 2px solid #000; }
+        .detail-item { margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px dotted #ccc; }
         .detail-item:last-child { border-bottom: none; margin-bottom: 0; }
         .prod-name { font-weight: 900; font-size: 1rem; color: #000; margin-bottom: 4px; display: block; }
         .pain-point { color: #d32f2f; font-size: 0.9rem; margin-bottom: 2px; }
         .key-point { color: #00695C; font-size: 0.9rem; font-weight: bold; }
-
-        /* --- 🏆 TOP 5 Highlights --- */
-        .top5-item {
-            background: #FFFDE7; border: 2px solid #000; border-radius: 10px;
-            padding: 12px; margin-bottom: 10px; position: relative;
-        }
-        .rank-badge {
-            position: absolute; top: -10px; left: -10px; width: 30px; height: 30px;
-            background: var(--mane-orange); color: #fff; border: 2px solid #000;
-            border-radius: 50%; display: flex; align-items: center; justify-content: center;
-            font-weight: 900; font-style: italic; box-shadow: 2px 2px 0 #000;
-        }
-        .top5-title { font-weight: 900; font-size: 1rem; margin-left: 15px; margin-bottom: 4px; display: block;}
-        .top5-desc { font-size: 0.9rem; color: #444; margin-left: 15px; line-height: 1.4;}
 
         /* --- Strategy Tabs --- */
         .tab-container { display: flex; gap: 10px; overflow-x: auto; padding-bottom: 5px; margin-bottom: 5px; }
@@ -181,13 +141,14 @@
         }
         .strategy-box {
             background: var(--horse-white); border: var(--border); border-radius: var(--radius);
-            box-shadow: var(--shadow); padding: 20px; margin-bottom: 25px; position: relative;
+            box-shadow: var(--shadow); padding: 0; margin-bottom: 25px; overflow: hidden;
         }
-        .tag-pill {
-            background: var(--ink-black); color: var(--horse-white);
-            padding: 4px 10px; border-radius: 4px; font-size: 0.8rem; font-weight: bold;
-            position: absolute; top: -15px; left: 20px; border: 2px solid #fff;
-        }
+        .strat-block { padding: 15px; border-bottom: 2px solid #000; }
+        .strat-block:last-child { border-bottom: none; }
+        .strat-mary { background: #FFF3E0; } 
+        .strat-marc { background: #E8EAF6; } /* Updated Class Name */
+        .person-title { font-weight: 900; font-size: 1rem; margin-bottom: 5px; display: flex; align-items: center; }
+        .person-text { font-size: 0.95rem; line-height: 1.5; color: #333; }
 
         /* --- CTA --- */
         .cta-big {
@@ -219,7 +180,7 @@
 <body>
 
 <div id="app">
-    <!-- Header (滿版圖片版) -->
+    <!-- Header -->
     <header>
         <img src="https://cdn.groupbuyforms.com/upload/images/vcf/37/ori/37a13c9173a340fbb1f5706ab9b65005.jpg" class="hero-img" alt="馬克瑪麗">
         <div class="header-content">
@@ -237,22 +198,11 @@
             <span>🏆 業績戰情室</span>
             <small style="font-weight:normal;">目標：120萬</small>
         </div>
-
         <div class="dashboard-row">
-            <div class="stat-group">
-                <span class="stat-label">目前累積金額</span>
-                <span class="stat-number" id="displayTotal">$0</span>
-            </div>
-            <div class="stat-group right">
-                <span class="stat-label">達成率</span>
-                <span class="stat-number orange" id="displayPercent">0%</span>
-            </div>
+            <div class="stat-group"><span class="stat-label">目前累積</span><span class="stat-number" id="displayTotal">$0</span></div>
+            <div class="stat-group right"><span class="stat-label">達成率</span><span class="stat-number orange" id="displayPercent">0%</span></div>
         </div>
-
-        <div class="progress-container">
-            <div class="progress-fill" id="progressBar"></div>
-        </div>
-
+        <div class="progress-container"><div class="progress-fill" id="progressBar"></div></div>
         <div class="daily-grid">
             <div style="font-size:0.8rem; font-weight:bold; margin-bottom:10px; color:#333;">📝 輸入每日業績：</div>
             <div class="daily-item"><span class="daily-date">1/21 (三)</span><input type="number" id="d1" class="daily-input" placeholder="-" oninput="calc()"></div>
@@ -262,151 +212,60 @@
             <div class="daily-item"><span class="daily-date">1/25 (日)</span><input type="number" id="d5" class="daily-input" placeholder="-" oninput="calc()"></div>
             <div class="daily-item"><span class="daily-date">1/26 (一)</span><input type="number" id="d6" class="daily-input" placeholder="-" oninput="calc()"></div>
             <div class="daily-item"><span class="daily-date">1/27 (二)</span><input type="number" id="d7" class="daily-input" placeholder="-" oninput="calc()"></div>
-            <div style="text-align:right; margin-top:10px;">
-                <span onclick="resetAll()" style="font-size:0.8rem; text-decoration:underline; cursor:pointer; color:#999;">清除重來</span>
-            </div>
+            <div style="text-align:right; margin-top:10px;"><span onclick="resetAll()" style="font-size:0.8rem; text-decoration:underline; cursor:pointer; color:#999;">清除重來</span></div>
         </div>
     </div>
 
-    <!-- 🔥 馬克瑪麗專屬組合 (可展開) -->
+    <!-- 🔥 M&M Combos -->
     <div class="card" style="background:none; border:none; box-shadow:none; padding:0;">
-        
-        <!-- Mary's Combo -->
+        <!-- Mary -->
         <div class="combo-card">
-            <div class="combo-header header-mary">
-                <span>🍊 瑪麗組合 (廚房/洗手)</span>
-                <div class="toggle-btn" onclick="toggleDetails('mary-details', this)">+</div>
-            </div>
+            <div class="combo-header header-mary"><span>🍊 瑪麗組合 (廚房/洗手)</span><div class="toggle-btn" onclick="toggleDetails('mary-details', this)">+</div></div>
             <div class="combo-body">
-                <div class="combo-price-row">
-                    <span class="final-price">$1,115</span>
-                    <span class="orig-price">$1,395</span>
-                    <span class="save-badge">省 $280</span>
-                </div>
-                <ul class="combo-items">
-                    <li>蔬果清潔劑、碗盤清潔劑(沐柚)、去油污廚房慕斯、胺基酸洗手慕斯、黃金鑽石海綿</li>
-                </ul>
+                <div class="combo-price-row"><span class="final-price">$1,115</span><span class="orig-price">$1,395</span><span class="save-badge">省 $280</span></div>
                 <div class="combo-target">🎯 適合：想輕鬆對付廚房油污、又想保護雙手的人！</div>
             </div>
-            <!-- Mary Details -->
             <div id="mary-details" class="combo-details">
-                <div class="detail-item">
-                    <span class="prod-name">① 蔬果清潔劑</span>
-                    <div class="pain-point">💔 痛點：擔心農藥殘留、花椰菜洗不乾淨</div>
-                    <div class="key-point">✨ 重點：食品級成分，能洗去脂溶性農藥，洗奶瓶也安心</div>
-                </div>
-                <div class="detail-item">
-                    <span class="prod-name">② 碗盤清潔劑 (沐柚)</span>
-                    <div class="pain-point">💔 痛點：富貴手、洗完手乾裂、化學味刺鼻</div>
-                    <div class="key-point">✨ 重點：添加蘆薈萃取保濕，沐柚香氣超療癒</div>
-                </div>
-                <div class="detail-item">
-                    <span class="prod-name">③ 去油污廚房慕斯</span>
-                    <div class="pain-point">💔 痛點：抽油煙機油垢刷到手痠</div>
-                    <div class="key-point">✨ 重點：靜置溶解油污，輕輕一擦就掉，免刷洗</div>
-                </div>
-                <div class="detail-item">
-                    <span class="prod-name">④ 胺基酸洗手慕斯</span>
-                    <div class="pain-point">💔 痛點：肥皂洗手很乾、小孩不愛洗手</div>
-                    <div class="key-point">✨ 重點：綿密泡泡，Ecocert 認證成分，洗完手嫩嫩的</div>
-                </div>
-                <div class="detail-item">
-                    <span class="prod-name">⑤ 黃金鑽石海綿</span>
-                    <div class="pain-point">💔 痛點：鋼刷會刮壞不沾鍋</div>
-                    <div class="key-point">✨ 重點：細緻鑽石砂，強力去污但不刮傷鍋具</div>
-                </div>
+                <div class="detail-item"><span class="prod-name">① 蔬果清潔劑</span><div class="pain-point">💔 痛點：擔心農藥殘留</div><div class="key-point">✨ 重點：食品級成分，能洗掉脂溶性農藥</div></div>
+                <div class="detail-item"><span class="prod-name">② 碗盤清潔劑 (沐柚)</span><div class="pain-point">💔 痛點：富貴手、洗完手乾裂</div><div class="key-point">✨ 重點：添加蘆薈保濕，沐柚香超療癒</div></div>
+                <div class="detail-item"><span class="prod-name">③ 去油污廚房慕斯</span><div class="pain-point">💔 痛點：抽油煙機油垢刷到手痠</div><div class="key-point">✨ 重點：靜置溶解，免刷洗</div></div>
+                <div class="detail-item"><span class="prod-name">④ 胺基酸洗手慕斯</span><div class="pain-point">💔 痛點：肥皂洗手很乾</div><div class="key-point">✨ 重點：綿密泡泡，Ecocert 認證成分</div></div>
+                <div class="detail-item"><span class="prod-name">⑤ 黃金鑽石海綿</span><div class="pain-point">💔 痛點：鋼刷會刮壞不沾鍋</div><div class="key-point">✨ 重點：強力去污但不傷鍋具</div></div>
             </div>
         </div>
-
-        <!-- Mark's Combo -->
+        <!-- Marc -->
         <div class="combo-card">
-            <div class="combo-header header-mark">
-                <span>👕 馬克組合 (洗衣/浴室)</span>
-                <div class="toggle-btn" onclick="toggleDetails('mark-details', this)">+</div>
-            </div>
+            <div class="combo-header header-marc"><span>👕 馬克組合 (洗衣/浴室)</span><div class="toggle-btn" onclick="toggleDetails('marc-details', this)">+</div></div>
             <div class="combo-body">
-                <div class="combo-price-row">
-                    <span class="final-price">$1,597</span>
-                    <span class="orig-price">$1,985</span>
-                    <span class="save-badge">省 $388</span>
-                </div>
-                <ul class="combo-items">
-                    <li>濃縮消臭洗衣精、衣物手洗精(微風)、手洗精補充瓶、除水垢浴室清潔劑、深層除黴凝膠</li>
-                </ul>
+                <div class="combo-price-row"><span class="final-price">$1,597</span><span class="orig-price">$1,985</span><span class="save-badge">省 $388</span></div>
                 <div class="combo-target">🎯 適合：獨居男子、重視衣物香氣、浴室清潔的懶人救星！</div>
             </div>
-            <!-- Mark Details -->
-            <div id="mark-details" class="combo-details">
-                <div class="detail-item">
-                    <span class="prod-name">① 濃縮消臭洗衣精</span>
-                    <div class="pain-point">💔 痛點：洗衣精很大罐很重、室內晾衣有霉味</div>
-                    <div class="key-point">✨ 重點：超濃縮用量省，針對台灣潮濕氣候設計，抗臭一流</div>
-                </div>
-                <div class="detail-item">
-                    <span class="prod-name">② 衣物手洗精 (微風)</span>
-                    <div class="pain-point">💔 痛點：內褲血漬、衣領汗漬很難洗</div>
-                    <div class="key-point">✨ 重點：蛋白質分解酵素，浸泡10分鐘髒污自動瓦解</div>
-                </div>
-                <div class="detail-item">
-                    <span class="prod-name">③ 手洗精補充瓶</span>
-                    <div class="key-point">✨ 重點：環保減塑，買補充瓶更划算 (微風香調)</div>
-                </div>
-                <div class="detail-item">
-                    <span class="prod-name">④ 除水垢浴室清潔劑</span>
-                    <div class="pain-point">💔 痛點：水龍頭、鏡子都是白白的水垢</div>
-                    <div class="key-point">✨ 重點：檸檬酸成分溶解水垢，噴完沖水就像飯店一樣亮</div>
-                </div>
-                <div class="detail-item">
-                    <span class="prod-name">⑤ 深層除黴凝膠</span>
-                    <div class="pain-point">💔 痛點：矽利康發黑刷不掉、浴室角落發霉</div>
-                    <div class="key-point">✨ 重點：視覺效果最強！塗上去放一晚，免刷直接變白</div>
-                </div>
+            <div id="marc-details" class="combo-details">
+                <div class="detail-item"><span class="prod-name">① 濃縮消臭洗衣精</span><div class="pain-point">💔 痛點：室內晾衣有霉味</div><div class="key-point">✨ 重點：抗臭一流，針對台灣潮濕氣候</div></div>
+                <div class="detail-item"><span class="prod-name">② 衣物手洗精 (微風)</span><div class="pain-point">💔 痛點：衣領汗漬很難洗</div><div class="key-point">✨ 重點：酵素分解，浸泡自動瓦解髒污</div></div>
+                <div class="detail-item"><span class="prod-name">③ 手洗精補充瓶</span><div class="key-point">✨ 重點：買補充瓶更划算 (微風香)</div></div>
+                <div class="detail-item"><span class="prod-name">④ 除水垢浴室清潔劑</span><div class="pain-point">💔 痛點：水龍頭都是白白水垢</div><div class="key-point">✨ 重點：檸檬酸溶解，沖水即亮</div></div>
+                <div class="detail-item"><span class="prod-name">⑤ 深層除黴凝膠</span><div class="pain-point">💔 痛點：矽利康發黑刷不掉</div><div class="key-point">✨ 重點：免刷！塗上去放一晚變白</div></div>
             </div>
         </div>
     </div>
 
-    <!-- 🏆 TOP 5 熱銷重點 -->
-    <div class="card">
-        <div class="card-title">🔥 團購 TOP 5 重點整理</div>
-        <div class="top5-item">
-            <div class="rank-badge">1</div>
-            <span class="top5-title">蔬果清潔劑</span>
-            <div class="top5-desc">食品級成分，能洗掉脂溶性農藥。洗花椰菜、葡萄超有感，媽媽族群最愛。</div>
+    <!-- 💡 Strategy (Split View) -->
+    <div class="card" style="padding:0; overflow:hidden;">
+        <div class="card-title" style="margin:20px 20px 10px 20px; border-bottom:none;">📅 每日戰略提點</div>
+        <div class="tab-container" style="padding:0 20px 15px 20px;">
+            <div class="tab active" onclick="setStrat(0, this)">1/21</div>
+            <div class="tab" onclick="setStrat(1, this)">1/22</div>
+            <div class="tab" onclick="setStrat(2, this)">1/23</div>
+            <div class="tab" onclick="setStrat(3, this)">1/24</div>
+            <div class="tab" onclick="setStrat(4, this)">1/25</div>
+            <div class="tab" onclick="setStrat(5, this)">1/26</div>
+            <div class="tab" onclick="setStrat(6, this)">1/27</div>
         </div>
-        <div class="top5-item">
-            <div class="rank-badge">2</div>
-            <span class="top5-title">碗盤清潔劑 (沐柚香)</span>
-            <div class="top5-desc">添加蘆薈萃取，洗完手不會乾澀發癢。沐柚香氣高級，洗碗變成享受。</div>
+        
+        <div class="strategy-box">
+            <div id="stratContent"></div>
         </div>
-        <div class="top5-item">
-            <div class="rank-badge">3</div>
-            <span class="top5-title">去油污廚房慕斯</span>
-            <div class="top5-desc">過年大掃除神物！噴在抽油煙機靜置後，油污自動溶解，不用大力刷洗。</div>
-        </div>
-        <div class="top5-item">
-            <div class="rank-badge">4</div>
-            <span class="top5-title">深層除黴凝膠</span>
-            <div class="top5-desc">視覺效果最強！塗在發霉矽利康上放一晚，隔天沖掉變全白，限動最好拍。</div>
-        </div>
-        <div class="top5-item">
-            <div class="rank-badge">5</div>
-            <span class="top5-title">濃縮消臭洗衣精</span>
-            <div class="top5-desc">用量超省，按壓一下洗全家衣服。針對台灣潮濕氣候設計，室內晾衣也不會有霉味。</div>
-        </div>
-    </div>
-
-    <!-- Strategy Tabs -->
-    <div class="tab-container">
-        <div class="tab active" onclick="setStrat(0, this)">1/21</div>
-        <div class="tab" onclick="setStrat(1, this)">1/22</div>
-        <div class="tab" onclick="setStrat(2, this)">1/23</div>
-        <div class="tab" onclick="setStrat(3, this)">1/24</div>
-        <div class="tab" onclick="setStrat(4, this)">1/25</div>
-        <div class="tab" onclick="setStrat(5, this)">1/26</div>
-        <div class="tab" onclick="setStrat(6, this)">1/27</div>
-    </div>
-    <div class="strategy-box">
-        <div id="stratContent"></div>
     </div>
 
     <!-- Tasks -->
@@ -437,63 +296,72 @@
     const GOAL = 1200000;
     const ids = ['d1','d2','d3','d4','d5','d6','d7'];
 
-    // Toggle Details Function
+    // Toggle Details
     function toggleDetails(id, btn) {
         var el = document.getElementById(id);
-        if (el.style.display === "block") {
-            el.style.display = "none";
-            btn.innerText = "+";
-        } else {
-            el.style.display = "block";
-            btn.innerText = "-";
-        }
+        if (el.style.display === "block") { el.style.display = "none"; btn.innerText = "+"; } 
+        else { el.style.display = "block"; btn.innerText = "-"; }
     }
 
-    // 1. Sales Calculation
+    // 1. Sales
     function calc() {
-        let total = 0;
-        let data = {};
+        let total = 0; let data = {};
         ids.forEach(id => {
             let val = document.getElementById(id).value;
-            if(val) {
-                let num = parseFloat(val);
-                total += num;
-                data[id] = num;
-            }
+            if(val) { total += parseFloat(val); data[id] = parseFloat(val); }
         });
-        localStorage.setItem('gb26_v14_sales', JSON.stringify(data));
-        
+        localStorage.setItem('gb26_v16_sales', JSON.stringify(data));
         document.getElementById('displayTotal').innerText = '$' + total.toLocaleString();
         let pct = (total / GOAL) * 100;
         document.getElementById('displayPercent').innerText = pct.toFixed(1) + '%';
         document.getElementById('progressBar').style.width = Math.min(pct, 100) + '%';
     }
-
     function loadSales() {
-        let data = JSON.parse(localStorage.getItem('gb26_v14_sales')) || {};
-        ids.forEach(id => {
-            if(data[id]) document.getElementById(id).value = data[id];
-        });
+        let data = JSON.parse(localStorage.getItem('gb26_v16_sales')) || {};
+        ids.forEach(id => { if(data[id]) document.getElementById(id).value = data[id]; });
         calc();
     }
-
     function resetAll() {
-        if(confirm('確定清除所有金額？')) {
-            localStorage.removeItem('gb26_v14_sales');
-            ids.forEach(id => document.getElementById(id).value = '');
-            calc();
-        }
+        if(confirm('清除所有金額？')) { localStorage.removeItem('gb26_v16_sales'); ids.forEach(id => document.getElementById(id).value = ''); calc(); }
     }
 
-    // 2. Strategy Data
+    // 2. Strategy Data (Split for Mary & Marc)
     const strats = [
-        { t: "首日搶早鳥", tag:"全體", c: "🎥 <b>畫面</b>：錄影滑動強調「早鳥50名」跟「年前到貨」。<br>💬 <b>話術</b>：前50名有送我最愛的小蔬果清潔劑，今年過年早，這團保證年前到！" },
-        { t: "主推：蔬果清潔", tag:"瑪麗組合", c: "🎥 <b>畫面</b>：實驗對比！清水洗花椰菜 vs 淨毒五郎洗花椰菜。<br>💬 <b>話術</b>：這罐是食品級的，過年要洗一堆水果請客，用這個洗完連皮吃都很安心。" },
-        { t: "主推：碗盤清潔", tag:"瑪麗組合", c: "🎥 <b>畫面</b>：特寫洗完碗的手背。<br>💬 <b>話術</b>：添加蘆薈，洗完手不會乾裂！沐柚香味很高級。" },
-        { t: "主推：廚房慕斯", tag:"瑪麗組合", c: "🎥 <b>畫面</b>：噴在抽油煙機，靜置5分鐘輕輕一擦。<br>💬 <b>話術</b>：大掃除救星！不要再用力刷了，油污自動溶解。" },
-        { t: "主推：洗手慕斯", tag:"瑪麗組合", c: "🎥 <b>畫面</b>：擠出綿密泡泡。<br>💬 <b>話術</b>：放在浴室整個高級起來，泡泡很綿密，小朋友也會愛上洗手。" },
-        { t: "倒數催曬單", tag:"抽獎", c: "🎥 <b>畫面</b>：截圖LINE群記事本跟粉專留言。<br>💬 <b>話術</b>：剩兩天！記得去粉專跟LINE群留言，兩邊都抽中你就發了！" },
-        { t: "最後幾小時", tag:"結團", c: "🎥 <b>畫面</b>：倒數貼紙 + 滿額贈緊張感。<br>💬 <b>話術</b>：最後上車機會，滿3000送的除煙噴霧快沒了！" }
+        { 
+            date: "1/21 (三) 開團首日",
+            mary: "🍊 <b>瑪麗 (蔬果組)</b>：<br>錄影強調「早鳥前50名送蔬果清潔劑」！喊話媽媽粉絲：「過年要洗很多水果請客，這罐一定要搶，洗完連皮吃都安心！」",
+            marc: "👕 <b>馬克 (洗衣組)</b>：<br>強調「保證年前到貨」！告訴大家：「不想過年衣服有霉味？現在下單洗衣精，除夕前一定送到。」"
+        },
+        { 
+            date: "1/22 (四) 產品實測",
+            mary: "🍊 <b>瑪麗</b>：<br>拍「花椰菜」清洗對比（清水vs蔬果清潔劑）。水珠滲透進去的畫面超療癒，推坑力 100%。",
+            marc: "👕 <b>馬克</b>：<br>預告明天的浴室清潔。可以先發一張水龍頭很髒的照片問大家：「你家廁所也這樣嗎？」"
+        },
+        { 
+            date: "1/23 (五) 浴室/廚房",
+            mary: "🍊 <b>瑪麗</b>：<br>主推「碗盤清潔劑」。特寫洗完碗的手背，強調：「這罐有加蘆薈，洗完手不會乾乾的！」",
+            marc: "👕 <b>馬克</b>：<br>主推「除水垢」。噴在滿是水垢的水龍頭，沖水後亮晶晶。文案：「我不想刷廁所，所以我用噴的。」"
+        },
+        { 
+            date: "1/24 (六) 大掃除日",
+            mary: "🍊 <b>瑪麗</b>：<br>主推「廚房慕斯」。去噴家裡的抽油煙機，拍油污溶解流下來的樣子。推瑪麗組合！",
+            marc: "👕 <b>馬克</b>：<br>主推「除黴凝膠」。找浴室角落發霉的矽利康塗上去，說：「今晚放著，明天見證奇蹟。」"
+        },
+        { 
+            date: "1/25 (日) 生活質感",
+            mary: "🍊 <b>瑪麗</b>：<br>主推「洗手慕斯」。擺在洗手台很漂亮，擠出泡泡說：「過年客人來，洗手也要有質感。」",
+            marc: "👕 <b>馬克</b>：<br>主推「手洗精」。適合獨居男子或洗貼身衣物，微風香氣很像高級飯店的味道。"
+        },
+        { 
+            date: "1/26 (一) 倒數催單",
+            mary: "🍊 <b>瑪麗</b>：<br>截圖「粉專曬單留言」。提醒：「有買的記得去留言抽悠活組，明天就結團囉！」",
+            marc: "👕 <b>馬克</b>：<br>截圖「LINE群記事本」。提醒：「LINE群也有專屬抽獎，兩邊都抽中你就發了。」"
+        },
+        { 
+            date: "1/27 (二) 最後幾小時",
+            mary: "🍊 <b>瑪麗</b>：<br>強調「滿3000送除煙噴霧」快沒了。最後一波催單：「瑪麗組合省$280，錯過等明年！」",
+            marc: "👕 <b>馬克</b>：<br>強調「馬克組合省$388」。倒數計時：「年前最後補貨機會，現在下單還來得及！」"
+        }
     ];
 
     function setStrat(idx, el) {
@@ -501,9 +369,14 @@
         el.classList.add('active');
         let s = strats[idx];
         document.getElementById('stratContent').innerHTML = `
-            <div class="tag-pill">${s.tag}</div>
-            <h3 style="margin:5px 0 10px 0;">${s.t}</h3>
-            <div style="line-height:1.6;">${s.c}</div>
+            <div class="strat-block strat-mary">
+                <div class="person-title">🍊 瑪麗</div>
+                <div class="person-text">${s.mary}</div>
+            </div>
+            <div class="strat-block strat-marc">
+                <div class="person-title">👕 馬克</div>
+                <div class="person-text">${s.marc}</div>
+            </div>
         `;
     }
 
@@ -515,7 +388,7 @@
         { txt: "【FB】青春點點點粉專發文 (抽悠活組)", done: false },
         { txt: "【IG】首日限動：早鳥禮 + 連結", done: false }
     ];
-    let tasks = JSON.parse(localStorage.getItem('gb26_v14_tasks')) || defTasks;
+    let tasks = JSON.parse(localStorage.getItem('gb26_v16_tasks')) || defTasks;
 
     function renderTasks() {
         let el = document.getElementById('taskList');
@@ -524,7 +397,6 @@
             let badge = '';
             if(t.txt.includes('LINE')) badge = '<span class="badge b-line">LINE</span>';
             if(t.txt.includes('FB')) badge = '<span class="badge b-fb">FB</span>';
-            
             el.innerHTML += `
                 <div class="task-row ${t.done?'done':''}">
                     <div class="check-box" onclick="togTask(${i})">${t.done?'✓':''}</div>
@@ -533,14 +405,11 @@
                 </div>
             `;
         });
-        localStorage.setItem('gb26_v14_tasks', JSON.stringify(tasks));
+        localStorage.setItem('gb26_v16_tasks', JSON.stringify(tasks));
     }
     
     function togTask(i) { tasks[i].done = !tasks[i].done; renderTasks(); }
-    function addTask() { 
-        let v = document.getElementById('newTask').value; 
-        if(v){ tasks.push({txt:v, done:false}); document.getElementById('newTask').value=''; renderTasks(); }
-    }
+    function addTask() { let v = document.getElementById('newTask').value; if(v){ tasks.push({txt:v, done:false}); document.getElementById('newTask').value=''; renderTasks(); }}
     function delTask(i) { if(confirm('刪除?')){ tasks.splice(i,1); renderTasks(); } }
 
     // 4. Timer
@@ -562,7 +431,6 @@
         }, 1000);
     }
 
-    // Init
     window.onload = function() {
         loadSales();
         setStrat(0, document.querySelector('.tab'));
